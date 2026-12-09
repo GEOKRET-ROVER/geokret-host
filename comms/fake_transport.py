@@ -125,7 +125,6 @@ class FakeTransport:
         self._queue: deque[bytes] = deque()
         self._seq = 0
 
-
     def open(self) -> None:
         if self._open:
             return
@@ -149,7 +148,6 @@ class FakeTransport:
 
     def send(self, data: bytes) -> None:
         pass
-
 
     def _simulate(self) -> None:
         now_s = self._clock() - self._t0

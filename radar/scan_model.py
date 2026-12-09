@@ -101,7 +101,6 @@ class ScanModel:
         self.last_rx_time: float | None = None
         self.points_received = 0
 
-
     def clear(self) -> None:
         for cell in self.cells:
             cell.state = CellState.UNKNOWN
@@ -144,7 +143,6 @@ class ScanModel:
             self.newest_t_ms = p.t_ms
         self.points_received += 1
 
-
     def cell(self, angle: int) -> Cell:
         return self.cells[angle % ANGLE_BINS]
 
@@ -169,7 +167,6 @@ class ScanModel:
         if age is not None and age > max_age_ms:
             return CellState.UNKNOWN
         return cell.state
-
 
     def segments(
         self,

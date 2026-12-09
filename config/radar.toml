@@ -1,0 +1,14 @@
+[source]
+fake = false
+
+[view]
+range_cm = 300
+fps = 30
+size_px = 900
+
+[scale]
+type = "power"
+#type = "linear"
+#type = "log"
+gamma = 1
+log_k = 10.0
