@@ -1,0 +1,7 @@
+{
+    "name": "ros2-intro",
+    "dockerComposeFile": "../docker-compose.yaml",
+    "service": "ros2",
+    "workspaceFolder": "/ros2_ws",
+    "shutdownAction": "none"
+}

@@ -1,0 +1,22 @@
+services:
+  ros2:
+    build: ./docker
+    image: geokret-host:jazzy
+    user: "1000:1000"  
+    volumes:
+      - ./ros2_ws:/ros2_ws # workspace
+      - ./docker/bashrc:/home/ubuntu/.bashrc:ro # my custom .bashrc based on /etc/skel
+      - /tmp/.X11-unix:/tmp/.X11-unix # gui
+    devices:
+      - /dev/dri:/dev/dri # GPU
+    group_add:
+      - "44" # getent group video
+      - "105" # getent group render
+    working_dir: /ros2_ws
+    environment:
+      - ROS_DOMAIN_ID=1
+      - DISPLAY=${DISPLAY}
+      - QT_X11_NO_MITSHM=1
+      - XDG_RUNTIME_DIR=/tmp/runtime-ubuntu
+    command: sleep infinity
+    init: true
