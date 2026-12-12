@@ -2,8 +2,8 @@
 
 import time
 
-from comms import Esp32Client
-from comms import UdpTransport
+from geokret_comms import Esp32Client
+from geokret_comms import UdpTransport
 
 
 def main() -> None:

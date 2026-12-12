@@ -4,7 +4,7 @@ import math
 import sys
 import time
 
-from comms import Esp32Client, UdpTransport
+from geokret_comms import Esp32Client, UdpTransport
 
 # --- Konfiguracja radaru ---
 MAX_DIST_CM = 100   # zasięg radaru (wszystko dalej nie zmieści się na okręgu)

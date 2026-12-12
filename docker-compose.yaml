@@ -2,7 +2,10 @@ services:
   ros2:
     build: ./docker
     image: geokret-host:jazzy
-    user: "1000:1000"  
+    pull_policy: build
+    user: "1000:1000"
+    network_mode: host
+    ipc: host
     volumes:
       - ./ros2_ws:/ros2_ws # workspace
       - ./docker/bashrc:/home/ubuntu/.bashrc:ro # my custom .bashrc based on /etc/skel
