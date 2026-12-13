@@ -4,8 +4,8 @@
   <name>geokret_comms</name>
   <version>0.0.0</version>
   <description>communication with firmware</description>
-  <maintainer email="ubuntu@todo.todo">ubuntu</maintainer>
-  <license>TODO: License declaration</license>
+  <maintainer email="szwoloszyn@gmail.com">codyysw</maintainer>
+  <license>MIT</license>
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>
